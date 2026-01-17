@@ -1,0 +1,127 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap");
+
+:root {
+  --Yellow: hsl(47, 88%, 63%);
+  --White: hsl(0, 0%, 100%);
+  --Gray-500: hsl(0, 0%, 42%);
+  --Gray-950: hsl(0, 0%, 7%);
+}
+
+body {
+  background-color: var(--Yellow);
+  font-size: 16px;
+  font-family: "Figtree", sans-serif;
+  font-weight: 500;
+}
+
+/* Card Container */
+.card-container {
+  background-color: var(--White);
+  border-radius: 20px;
+  border-top: 2px solid var(--Gray-950);
+  border-left: 2px solid var(--Gray-950);
+  border-bottom: 10px solid var(--Gray-950);
+  border-right: 10px solid var(--Gray-950);
+  box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  margin: 30px auto;
+  max-width: 350px;
+  transition: transform 0.3s ease;
+}
+
+.card-container:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.article-image {
+  border-radius: 10px;
+  width: 100%;
+  height: auto;
+}
+
+/* Headings */
+h2 {
+  color: var(--Gray-950);
+  font-weight: 700;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+h2:hover {
+  color: var(--Yellow);
+  cursor: pointer;
+}
+
+h3 {
+  color: var(--Gray-950);
+  background-color: var(--Yellow);
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+/* Text Elements */
+.published {
+  color: var(--Gray-950);
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+.description {
+  color: var(--Gray-500);
+  font-size: 0.95rem;
+}
+
+/* Author Section */
+.author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.author img {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.author p {
+  color: var(--Gray-500);
+  font-weight: 700;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  body {
+    font-size: 14px;
+  }
+
+  .card-container {
+    padding: 20px;
+    margin: 20px auto;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  h3 {
+    font-size: 0.75rem;
+  }
+
+  .description {
+    font-size: 0.875rem;
+  }
+}
